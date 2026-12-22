@@ -46,9 +46,6 @@ Trained and compared CNN architectures on 10,000+ driver images, then used salie
 
 ## 💼 Experience
 
-**Data Science Practicum Lead** · *Northeastern × Tadavo* · Sep 2026 – Present
-Built a Python pipeline pulling 654 running shoe records with 68 fields from 29 sources, designed the data model, and used spaCy and LLMs to turn customer reviews into structured data.
-
 **Teaching Assistant, CS1210** · *Khoury College* · June 2026 – Present
 Mentor 50+ students on co-op prep and co-lead the AI @ Work workshop on using and validating AI tools at work.
 
